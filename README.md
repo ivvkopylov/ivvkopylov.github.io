@@ -1,1 +1,0 @@
-# ivvkopylov.github.io
